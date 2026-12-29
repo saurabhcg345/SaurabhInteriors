@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "SI001",
+    "name": "Amber Salon",
+    "category": "Living Rooms",
+    "style": "Modern",
+    "location": "Ravet",
+    "area": 180,
+    "budget": 270000,
+    "weeks": 4,
+    "description": "Warm walnut tones set the scene for conversation without blocking the balcony.",
+    "details": "This 180 sq ft modern brief in Ravet pairs a reading corner with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Reading corner",
+      "Floating media unit"
+    ],
+    "image": "01.webp",
+    "gallery": [
+      "01.webp",
+      "02.webp",
+      "03.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "SI002",
+    "name": "Lotus Salon",
+    "category": "Living Rooms",
+    "style": "Contemporary",
+    "location": "Wakad",
+    "area": 217,
+    "budget": 391000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for conversation without blocking the balcony.",
+    "details": "This 217 sq ft contemporary brief in Wakad pairs a floating media unit with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Floating media unit",
+      "Window bench"
+    ],
+    "image": "01.webp",
+    "gallery": [
+      "01.webp",
+      "02.webp",
+      "03.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI003",
+    "name": "Sandalwood Salon",
+    "category": "Living Rooms",
+    "style": "Minimalist",
+    "location": "Hinjewadi",
+    "area": 254,
+    "budget": 356000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for conversation without blocking the balcony.",
+    "details": "This 254 sq ft minimalist brief in Hinjewadi pairs a window bench with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Window bench",
+      "Reading corner"
+    ],
+    "image": "02.webp",
+    "gallery": [
+      "02.webp",
+      "03.webp",
+      "01.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI004",
+    "name": "Banyan Salon",
+    "category": "Living Rooms",
+    "style": "Scandinavian",
+    "location": "Baner",
+    "area": 186,
+    "budget": 298000,
+    "weeks": 4,
+    "description": "Light oak tones set the scene for conversation without blocking the balcony.",
+    "details": "This 186 sq ft scandinavian brief in Baner pairs a reading corner with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Reading corner",
+      "Floating media unit"
+    ],
+    "image": "02.webp",
+    "gallery": [
+      "02.webp",
+      "03.webp",
+      "01.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI005",
+    "name": "Tamarind Salon",
+    "category": "Living Rooms",
+    "style": "Traditional Indian",
+    "location": "Punawale",
+    "area": 223,
+    "budget": 457000,
+    "weeks": 5,
+    "description": "Deep bronze tones set the scene for conversation without blocking the balcony.",
+    "details": "This 223 sq ft traditional indian brief in Punawale pairs a floating media unit with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Floating media unit",
+      "Window bench"
+    ],
+    "image": "03.webp",
+    "gallery": [
+      "03.webp",
+      "01.webp",
+      "02.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI006",
+    "name": "Silk Salon",
+    "category": "Living Rooms",
+    "style": "Industrial",
+    "location": "Tathawade",
+    "area": 260,
+    "budget": 455000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for conversation without blocking the balcony.",
+    "details": "This 260 sq ft industrial brief in Tathawade pairs a window bench with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Window bench",
+      "Reading corner"
+    ],
+    "image": "01.webp",
+    "gallery": [
+      "01.webp",
+      "02.webp",
+      "03.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI007",
+    "name": "Indigo Salon",
+    "category": "Living Rooms",
+    "style": "Luxury",
+    "location": "Kiwale",
+    "area": 192,
+    "budget": 499000,
+    "weeks": 6,
+    "description": "Deep bronze tones set the scene for conversation without blocking the balcony.",
+    "details": "This 192 sq ft luxury brief in Kiwale pairs a reading corner with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Reading corner",
+      "Floating media unit"
+    ],
+    "image": "03.webp",
+    "gallery": [
+      "03.webp",
+      "01.webp",
+      "02.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI008",
+    "name": "Jasmine Salon",
+    "category": "Living Rooms",
+    "style": "Bohemian",
+    "location": "Pimple Saudagar",
+    "area": 229,
+    "budget": 389000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for conversation without blocking the balcony.",
+    "details": "This 229 sq ft bohemian brief in Pimple Saudagar pairs a floating media unit with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Floating media unit",
+      "Window bench"
+    ],
+    "image": "02.webp",
+    "gallery": [
+      "02.webp",
+      "03.webp",
+      "01.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI009",
+    "name": "Gulmohar Salon",
+    "category": "Living Rooms",
+    "style": "Modern",
+    "location": "Balewadi",
+    "area": 266,
+    "budget": 399000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for conversation without blocking the balcony.",
+    "details": "This 266 sq ft modern brief in Balewadi pairs a window bench with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Window bench",
+      "Reading corner"
+    ],
+    "image": "01.webp",
+    "gallery": [
+      "01.webp",
+      "02.webp",
+      "03.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI010",
+    "name": "Monsoon Salon",
+    "category": "Living Rooms",
+    "style": "Contemporary",
+    "location": "Aundh",
+    "area": 198,
+    "budget": 356000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for conversation without blocking the balcony.",
+    "details": "This 198 sq ft contemporary brief in Aundh pairs a reading corner with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Reading corner",
+      "Floating media unit"
+    ],
+    "image": "01.webp",
+    "gallery": [
+      "01.webp",
+      "02.webp",
+      "03.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI011",
+    "name": "Mango Salon",
+    "category": "Living Rooms",
+    "style": "Minimalist",
+    "location": "Ravet",
+    "area": 235,
+    "budget": 329000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for conversation without blocking the balcony.",
+    "details": "This 235 sq ft minimalist brief in Ravet pairs a floating media unit with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Floating media unit",
+      "Window bench"
+    ],
+    "image": "02.webp",
+    "gallery": [
+      "02.webp",
+      "03.webp",
+      "01.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI012",
+    "name": "Pearl Salon",
+    "category": "Living Rooms",
+    "style": "Scandinavian",
+    "location": "Wakad",
+    "area": 272,
+    "budget": 435000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for conversation without blocking the balcony.",
+    "details": "This 272 sq ft scandinavian brief in Wakad pairs a window bench with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Window bench",
+      "Reading corner"
+    ],
+    "image": "02.webp",
+    "gallery": [
+      "02.webp",
+      "03.webp",
+      "01.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI013",
+    "name": "Copper Salon",
+    "category": "Living Rooms",
+    "style": "Traditional Indian",
+    "location": "Hinjewadi",
+    "area": 204,
+    "budget": 418000,
+    "weeks": 5,
+    "description": "Deep bronze tones set the scene for conversation without blocking the balcony.",
+    "details": "This 204 sq ft traditional indian brief in Hinjewadi pairs a reading corner with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Reading corner",
+      "Floating media unit"
+    ],
+    "image": "03.webp",
+    "gallery": [
+      "03.webp",
+      "01.webp",
+      "02.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI014",
+    "name": "Iris Salon",
+    "category": "Living Rooms",
+    "style": "Industrial",
+    "location": "Baner",
+    "area": 241,
+    "budget": 422000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for conversation without blocking the balcony.",
+    "details": "This 241 sq ft industrial brief in Baner pairs a floating media unit with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Floating media unit",
+      "Window bench"
+    ],
+    "image": "01.webp",
+    "gallery": [
+      "01.webp",
+      "02.webp",
+      "03.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI015",
+    "name": "Cedar Salon",
+    "category": "Living Rooms",
+    "style": "Luxury",
+    "location": "Punawale",
+    "area": 278,
+    "budget": 723000,
+    "weeks": 7,
+    "description": "Deep bronze tones set the scene for conversation without blocking the balcony.",
+    "details": "This 278 sq ft luxury brief in Punawale pairs a window bench with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep the centre open and frame the seating with low storage.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Linen upholstery",
+      "Brushed brass"
+    ],
+    "features": [
+      "Window bench",
+      "Reading corner"
+    ],
+    "image": "03.webp",
+    "gallery": [
+      "03.webp",
+      "01.webp",
+      "02.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI016",
+    "name": "Amber Retreat",
+    "category": "Bedrooms",
+    "style": "Bohemian",
+    "location": "Tathawade",
+    "area": 130,
+    "budget": 240000,
+    "weeks": 4,
+    "description": "Light oak tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 130 sq ft bohemian brief in Tathawade pairs a bedside niches with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Bedside niches",
+      "Sliding wardrobe"
+    ],
+    "image": "12.webp",
+    "gallery": [
+      "12.webp",
+      "13.webp",
+      "11.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI017",
+    "name": "Lotus Retreat",
+    "category": "Bedrooms",
+    "style": "Modern",
+    "location": "Kiwale",
+    "area": 167,
+    "budget": 276000,
+    "weeks": 4,
+    "description": "Warm walnut tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 167 sq ft modern brief in Kiwale pairs a sliding wardrobe with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Sliding wardrobe",
+      "Vanity alcove"
+    ],
+    "image": "11.webp",
+    "gallery": [
+      "11.webp",
+      "12.webp",
+      "13.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "SI018",
+    "name": "Sandalwood Retreat",
+    "category": "Bedrooms",
+    "style": "Contemporary",
+    "location": "Pimple Saudagar",
+    "area": 204,
+    "budget": 398000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 204 sq ft contemporary brief in Pimple Saudagar pairs a vanity alcove with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Vanity alcove",
+      "Bedside niches"
+    ],
+    "image": "11.webp",
+    "gallery": [
+      "11.webp",
+      "12.webp",
+      "13.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI019",
+    "name": "Banyan Retreat",
+    "category": "Bedrooms",
+    "style": "Minimalist",
+    "location": "Balewadi",
+    "area": 136,
+    "budget": 211000,
+    "weeks": 4,
+    "description": "Light oak tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 136 sq ft minimalist brief in Balewadi pairs a bedside niches with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Bedside niches",
+      "Sliding wardrobe"
+    ],
+    "image": "12.webp",
+    "gallery": [
+      "12.webp",
+      "13.webp",
+      "11.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI020",
+    "name": "Tamarind Retreat",
+    "category": "Bedrooms",
+    "style": "Scandinavian",
+    "location": "Aundh",
+    "area": 173,
+    "budget": 303000,
+    "weeks": 4,
+    "description": "Light oak tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 173 sq ft scandinavian brief in Aundh pairs a sliding wardrobe with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Sliding wardrobe",
+      "Vanity alcove"
+    ],
+    "image": "12.webp",
+    "gallery": [
+      "12.webp",
+      "13.webp",
+      "11.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI021",
+    "name": "Silk Retreat",
+    "category": "Bedrooms",
+    "style": "Traditional Indian",
+    "location": "Ravet",
+    "area": 210,
+    "budget": 462000,
+    "weeks": 5,
+    "description": "Deep bronze tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 210 sq ft traditional indian brief in Ravet pairs a vanity alcove with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Vanity alcove",
+      "Bedside niches"
+    ],
+    "image": "13.webp",
+    "gallery": [
+      "13.webp",
+      "11.webp",
+      "12.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI022",
+    "name": "Indigo Retreat",
+    "category": "Bedrooms",
+    "style": "Industrial",
+    "location": "Wakad",
+    "area": 142,
+    "budget": 270000,
+    "weeks": 4,
+    "description": "Warm walnut tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 142 sq ft industrial brief in Wakad pairs a bedside niches with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Bedside niches",
+      "Sliding wardrobe"
+    ],
+    "image": "11.webp",
+    "gallery": [
+      "11.webp",
+      "12.webp",
+      "13.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI023",
+    "name": "Jasmine Retreat",
+    "category": "Bedrooms",
+    "style": "Luxury",
+    "location": "Hinjewadi",
+    "area": 179,
+    "budget": 492000,
+    "weeks": 6,
+    "description": "Deep bronze tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 179 sq ft luxury brief in Hinjewadi pairs a sliding wardrobe with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Sliding wardrobe",
+      "Vanity alcove"
+    ],
+    "image": "13.webp",
+    "gallery": [
+      "13.webp",
+      "11.webp",
+      "12.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI024",
+    "name": "Gulmohar Retreat",
+    "category": "Bedrooms",
+    "style": "Bohemian",
+    "location": "Baner",
+    "area": 216,
+    "budget": 400000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 216 sq ft bohemian brief in Baner pairs a vanity alcove with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Vanity alcove",
+      "Bedside niches"
+    ],
+    "image": "12.webp",
+    "gallery": [
+      "12.webp",
+      "13.webp",
+      "11.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI025",
+    "name": "Monsoon Retreat",
+    "category": "Bedrooms",
+    "style": "Modern",
+    "location": "Punawale",
+    "area": 148,
+    "budget": 244000,
+    "weeks": 4,
+    "description": "Warm walnut tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 148 sq ft modern brief in Punawale pairs a bedside niches with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Bedside niches",
+      "Sliding wardrobe"
+    ],
+    "image": "11.webp",
+    "gallery": [
+      "11.webp",
+      "12.webp",
+      "13.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI026",
+    "name": "Mango Retreat",
+    "category": "Bedrooms",
+    "style": "Contemporary",
+    "location": "Tathawade",
+    "area": 185,
+    "budget": 361000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 185 sq ft contemporary brief in Tathawade pairs a sliding wardrobe with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Sliding wardrobe",
+      "Vanity alcove"
+    ],
+    "image": "11.webp",
+    "gallery": [
+      "11.webp",
+      "12.webp",
+      "13.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI027",
+    "name": "Pearl Retreat",
+    "category": "Bedrooms",
+    "style": "Minimalist",
+    "location": "Kiwale",
+    "area": 222,
+    "budget": 344000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 222 sq ft minimalist brief in Kiwale pairs a vanity alcove with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Vanity alcove",
+      "Bedside niches"
+    ],
+    "image": "12.webp",
+    "gallery": [
+      "12.webp",
+      "13.webp",
+      "11.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI028",
+    "name": "Copper Retreat",
+    "category": "Bedrooms",
+    "style": "Scandinavian",
+    "location": "Pimple Saudagar",
+    "area": 154,
+    "budget": 270000,
+    "weeks": 4,
+    "description": "Light oak tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 154 sq ft scandinavian brief in Pimple Saudagar pairs a bedside niches with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Bedside niches",
+      "Sliding wardrobe"
+    ],
+    "image": "12.webp",
+    "gallery": [
+      "12.webp",
+      "13.webp",
+      "11.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI029",
+    "name": "Iris Retreat",
+    "category": "Bedrooms",
+    "style": "Traditional Indian",
+    "location": "Balewadi",
+    "area": 191,
+    "budget": 420000,
+    "weeks": 5,
+    "description": "Deep bronze tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 191 sq ft traditional indian brief in Balewadi pairs a sliding wardrobe with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Sliding wardrobe",
+      "Vanity alcove"
+    ],
+    "image": "13.webp",
+    "gallery": [
+      "13.webp",
+      "11.webp",
+      "12.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI030",
+    "name": "Cedar Retreat",
+    "category": "Bedrooms",
+    "style": "Industrial",
+    "location": "Aundh",
+    "area": 228,
+    "budget": 433000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for a quiet transition from work to sleep.",
+    "details": "This 228 sq ft industrial brief in Aundh pairs a vanity alcove with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Keep wardrobe doors clear of the bed and soften evening light.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Cotton weave",
+      "Brushed brass"
+    ],
+    "features": [
+      "Vanity alcove",
+      "Bedside niches"
+    ],
+    "image": "11.webp",
+    "gallery": [
+      "11.webp",
+      "12.webp",
+      "13.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI031",
+    "name": "Amber Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Luxury",
+    "location": "Ravet",
+    "area": 90,
+    "budget": 338000,
+    "weeks": 5,
+    "description": "Deep bronze tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 90 sq ft luxury brief in Ravet pairs a pull-out pantry with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Pull-out pantry",
+      "Deep pot drawers"
+    ],
+    "image": "23.webp",
+    "gallery": [
+      "23.webp",
+      "21.webp",
+      "22.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI032",
+    "name": "Lotus Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Bohemian",
+    "location": "Wakad",
+    "area": 127,
+    "budget": 362000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 127 sq ft bohemian brief in Wakad pairs a deep pot drawers with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Deep pot drawers",
+      "Breakfast ledge"
+    ],
+    "image": "22.webp",
+    "gallery": [
+      "22.webp",
+      "23.webp",
+      "21.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI033",
+    "name": "Sandalwood Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Modern",
+    "location": "Hinjewadi",
+    "area": 164,
+    "budget": 435000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 164 sq ft modern brief in Hinjewadi pairs a breakfast ledge with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Breakfast ledge",
+      "Pull-out pantry"
+    ],
+    "image": "21.webp",
+    "gallery": [
+      "21.webp",
+      "22.webp",
+      "23.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "SI034",
+    "name": "Banyan Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Contemporary",
+    "location": "Baner",
+    "area": 96,
+    "budget": 283000,
+    "weeks": 4,
+    "description": "Warm walnut tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 96 sq ft contemporary brief in Baner pairs a pull-out pantry with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Pull-out pantry",
+      "Deep pot drawers"
+    ],
+    "image": "21.webp",
+    "gallery": [
+      "21.webp",
+      "22.webp",
+      "23.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI035",
+    "name": "Tamarind Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Minimalist",
+    "location": "Punawale",
+    "area": 133,
+    "budget": 339000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 133 sq ft minimalist brief in Punawale pairs a deep pot drawers with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Deep pot drawers",
+      "Breakfast ledge"
+    ],
+    "image": "22.webp",
+    "gallery": [
+      "22.webp",
+      "23.webp",
+      "21.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI036",
+    "name": "Silk Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Scandinavian",
+    "location": "Tathawade",
+    "area": 170,
+    "budget": 468000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 170 sq ft scandinavian brief in Tathawade pairs a breakfast ledge with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Breakfast ledge",
+      "Pull-out pantry"
+    ],
+    "image": "22.webp",
+    "gallery": [
+      "22.webp",
+      "23.webp",
+      "21.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI037",
+    "name": "Indigo Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Traditional Indian",
+    "location": "Kiwale",
+    "area": 102,
+    "budget": 326000,
+    "weeks": 5,
+    "description": "Deep bronze tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 102 sq ft traditional indian brief in Kiwale pairs a pull-out pantry with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Pull-out pantry",
+      "Deep pot drawers"
+    ],
+    "image": "23.webp",
+    "gallery": [
+      "23.webp",
+      "21.webp",
+      "22.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI038",
+    "name": "Jasmine Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Industrial",
+    "location": "Pimple Saudagar",
+    "area": 139,
+    "budget": 403000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 139 sq ft industrial brief in Pimple Saudagar pairs a deep pot drawers with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Deep pot drawers",
+      "Breakfast ledge"
+    ],
+    "image": "21.webp",
+    "gallery": [
+      "21.webp",
+      "22.webp",
+      "23.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI039",
+    "name": "Gulmohar Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Luxury",
+    "location": "Balewadi",
+    "area": 176,
+    "budget": 660000,
+    "weeks": 7,
+    "description": "Deep bronze tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 176 sq ft luxury brief in Balewadi pairs a breakfast ledge with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Breakfast ledge",
+      "Pull-out pantry"
+    ],
+    "image": "23.webp",
+    "gallery": [
+      "23.webp",
+      "21.webp",
+      "22.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI040",
+    "name": "Monsoon Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Bohemian",
+    "location": "Aundh",
+    "area": 108,
+    "budget": 308000,
+    "weeks": 4,
+    "description": "Light oak tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 108 sq ft bohemian brief in Aundh pairs a pull-out pantry with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Pull-out pantry",
+      "Deep pot drawers"
+    ],
+    "image": "22.webp",
+    "gallery": [
+      "22.webp",
+      "23.webp",
+      "21.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI041",
+    "name": "Mango Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Modern",
+    "location": "Ravet",
+    "area": 145,
+    "budget": 384000,
+    "weeks": 5,
+    "description": "Warm walnut tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 145 sq ft modern brief in Ravet pairs a deep pot drawers with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Deep pot drawers",
+      "Breakfast ledge"
+    ],
+    "image": "21.webp",
+    "gallery": [
+      "21.webp",
+      "22.webp",
+      "23.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI042",
+    "name": "Pearl Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Contemporary",
+    "location": "Wakad",
+    "area": 182,
+    "budget": 537000,
+    "weeks": 6,
+    "description": "Warm walnut tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 182 sq ft contemporary brief in Wakad pairs a breakfast ledge with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Breakfast ledge",
+      "Pull-out pantry"
+    ],
+    "image": "21.webp",
+    "gallery": [
+      "21.webp",
+      "22.webp",
+      "23.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI043",
+    "name": "Copper Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Minimalist",
+    "location": "Hinjewadi",
+    "area": 114,
+    "budget": 291000,
+    "weeks": 4,
+    "description": "Light oak tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 114 sq ft minimalist brief in Hinjewadi pairs a pull-out pantry with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Pull-out pantry",
+      "Deep pot drawers"
+    ],
+    "image": "22.webp",
+    "gallery": [
+      "22.webp",
+      "23.webp",
+      "21.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI044",
+    "name": "Iris Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Scandinavian",
+    "location": "Baner",
+    "area": 151,
+    "budget": 415000,
+    "weeks": 5,
+    "description": "Light oak tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 151 sq ft scandinavian brief in Baner pairs a deep pot drawers with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Deep pot drawers",
+      "Breakfast ledge"
+    ],
+    "image": "22.webp",
+    "gallery": [
+      "22.webp",
+      "23.webp",
+      "21.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI045",
+    "name": "Cedar Kitchen",
+    "category": "Modular Kitchens",
+    "style": "Traditional Indian",
+    "location": "Punawale",
+    "area": 188,
+    "budget": 602000,
+    "weeks": 6,
+    "description": "Deep bronze tones set the scene for two cooks sharing one prep zone.",
+    "details": "This 188 sq ft traditional indian brief in Punawale pairs a breakfast ledge with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Group dry goods near the entrance and keep the sink beside the prep surface.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Quartz worktop",
+      "Brushed brass"
+    ],
+    "features": [
+      "Breakfast ledge",
+      "Pull-out pantry"
+    ],
+    "image": "23.webp",
+    "gallery": [
+      "23.webp",
+      "21.webp",
+      "22.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI046",
+    "name": "Amber Studio",
+    "category": "Office Interiors",
+    "style": "Industrial",
+    "location": "Tathawade",
+    "area": 360,
+    "budget": 576000,
+    "weeks": 6,
+    "description": "Warm walnut tones set the scene for switching between solo work and team reviews.",
+    "details": "This 360 sq ft industrial brief in Tathawade pairs a focus booths with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Focus booths",
+      "Shared project table"
+    ],
+    "image": "31.webp",
+    "gallery": [
+      "31.webp",
+      "32.webp",
+      "33.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI047",
+    "name": "Lotus Studio",
+    "category": "Office Interiors",
+    "style": "Luxury",
+    "location": "Kiwale",
+    "area": 508,
+    "budget": 1245000,
+    "weeks": 10,
+    "description": "Deep bronze tones set the scene for switching between solo work and team reviews.",
+    "details": "This 508 sq ft luxury brief in Kiwale pairs a shared project table with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Shared project table",
+      "Acoustic screens"
+    ],
+    "image": "33.webp",
+    "gallery": [
+      "33.webp",
+      "31.webp",
+      "32.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI048",
+    "name": "Sandalwood Studio",
+    "category": "Office Interiors",
+    "style": "Bohemian",
+    "location": "Pimple Saudagar",
+    "area": 656,
+    "budget": 1017000,
+    "weeks": 9,
+    "description": "Light oak tones set the scene for switching between solo work and team reviews.",
+    "details": "This 656 sq ft bohemian brief in Pimple Saudagar pairs a acoustic screens with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Acoustic screens",
+      "Focus booths"
+    ],
+    "image": "32.webp",
+    "gallery": [
+      "32.webp",
+      "33.webp",
+      "31.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI049",
+    "name": "Banyan Studio",
+    "category": "Office Interiors",
+    "style": "Modern",
+    "location": "Balewadi",
+    "area": 384,
+    "budget": 518000,
+    "weeks": 6,
+    "description": "Warm walnut tones set the scene for switching between solo work and team reviews.",
+    "details": "This 384 sq ft modern brief in Balewadi pairs a focus booths with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Focus booths",
+      "Shared project table"
+    ],
+    "image": "31.webp",
+    "gallery": [
+      "31.webp",
+      "32.webp",
+      "33.webp"
+    ],
+    "featured": true
+  },
+  {
+    "id": "SI050",
+    "name": "Tamarind Studio",
+    "category": "Office Interiors",
+    "style": "Contemporary",
+    "location": "Aundh",
+    "area": 532,
+    "budget": 878000,
+    "weeks": 8,
+    "description": "Warm walnut tones set the scene for switching between solo work and team reviews.",
+    "details": "This 532 sq ft contemporary brief in Aundh pairs a shared project table with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Shared project table",
+      "Acoustic screens"
+    ],
+    "image": "31.webp",
+    "gallery": [
+      "31.webp",
+      "32.webp",
+      "33.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI051",
+    "name": "Silk Studio",
+    "category": "Office Interiors",
+    "style": "Minimalist",
+    "location": "Ravet",
+    "area": 680,
+    "budget": 850000,
+    "weeks": 8,
+    "description": "Light oak tones set the scene for switching between solo work and team reviews.",
+    "details": "This 680 sq ft minimalist brief in Ravet pairs a acoustic screens with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Acoustic screens",
+      "Focus booths"
+    ],
+    "image": "32.webp",
+    "gallery": [
+      "32.webp",
+      "33.webp",
+      "31.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI052",
+    "name": "Indigo Studio",
+    "category": "Office Interiors",
+    "style": "Scandinavian",
+    "location": "Wakad",
+    "area": 408,
+    "budget": 592000,
+    "weeks": 6,
+    "description": "Light oak tones set the scene for switching between solo work and team reviews.",
+    "details": "This 408 sq ft scandinavian brief in Wakad pairs a focus booths with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Focus booths",
+      "Shared project table"
+    ],
+    "image": "32.webp",
+    "gallery": [
+      "32.webp",
+      "33.webp",
+      "31.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI053",
+    "name": "Jasmine Studio",
+    "category": "Office Interiors",
+    "style": "Traditional Indian",
+    "location": "Hinjewadi",
+    "area": 556,
+    "budget": 1056000,
+    "weeks": 9,
+    "description": "Deep bronze tones set the scene for switching between solo work and team reviews.",
+    "details": "This 556 sq ft traditional indian brief in Hinjewadi pairs a shared project table with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Shared project table",
+      "Acoustic screens"
+    ],
+    "image": "33.webp",
+    "gallery": [
+      "33.webp",
+      "31.webp",
+      "32.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI054",
+    "name": "Gulmohar Studio",
+    "category": "Office Interiors",
+    "style": "Industrial",
+    "location": "Baner",
+    "area": 704,
+    "budget": 1126000,
+    "weeks": 10,
+    "description": "Warm walnut tones set the scene for switching between solo work and team reviews.",
+    "details": "This 704 sq ft industrial brief in Baner pairs a acoustic screens with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Acoustic screens",
+      "Focus booths"
+    ],
+    "image": "31.webp",
+    "gallery": [
+      "31.webp",
+      "32.webp",
+      "33.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI055",
+    "name": "Monsoon Studio",
+    "category": "Office Interiors",
+    "style": "Luxury",
+    "location": "Punawale",
+    "area": 432,
+    "budget": 1058000,
+    "weeks": 9,
+    "description": "Deep bronze tones set the scene for switching between solo work and team reviews.",
+    "details": "This 432 sq ft luxury brief in Punawale pairs a focus booths with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#462d20",
+      "#ac803e",
+      "#393c26"
+    ],
+    "materials": [
+      "Dark teak",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Focus booths",
+      "Shared project table"
+    ],
+    "image": "33.webp",
+    "gallery": [
+      "33.webp",
+      "31.webp",
+      "32.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI056",
+    "name": "Mango Studio",
+    "category": "Office Interiors",
+    "style": "Bohemian",
+    "location": "Tathawade",
+    "area": 580,
+    "budget": 899000,
+    "weeks": 8,
+    "description": "Light oak tones set the scene for switching between solo work and team reviews.",
+    "details": "This 580 sq ft bohemian brief in Tathawade pairs a shared project table with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Shared project table",
+      "Acoustic screens"
+    ],
+    "image": "32.webp",
+    "gallery": [
+      "32.webp",
+      "33.webp",
+      "31.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI057",
+    "name": "Pearl Studio",
+    "category": "Office Interiors",
+    "style": "Modern",
+    "location": "Kiwale",
+    "area": 728,
+    "budget": 983000,
+    "weeks": 9,
+    "description": "Warm walnut tones set the scene for switching between solo work and team reviews.",
+    "details": "This 728 sq ft modern brief in Kiwale pairs a acoustic screens with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Acoustic screens",
+      "Focus booths"
+    ],
+    "image": "31.webp",
+    "gallery": [
+      "31.webp",
+      "32.webp",
+      "33.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI058",
+    "name": "Copper Studio",
+    "category": "Office Interiors",
+    "style": "Contemporary",
+    "location": "Pimple Saudagar",
+    "area": 456,
+    "budget": 752000,
+    "weeks": 7,
+    "description": "Warm walnut tones set the scene for switching between solo work and team reviews.",
+    "details": "This 456 sq ft contemporary brief in Pimple Saudagar pairs a focus booths with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#69422d",
+      "#dbbc82",
+      "#efe2cd"
+    ],
+    "materials": [
+      "Walnut veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Focus booths",
+      "Shared project table"
+    ],
+    "image": "31.webp",
+    "gallery": [
+      "31.webp",
+      "32.webp",
+      "33.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI059",
+    "name": "Iris Studio",
+    "category": "Office Interiors",
+    "style": "Minimalist",
+    "location": "Balewadi",
+    "area": 604,
+    "budget": 755000,
+    "weeks": 7,
+    "description": "Light oak tones set the scene for switching between solo work and team reviews.",
+    "details": "This 604 sq ft minimalist brief in Balewadi pairs a shared project table with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Shared project table",
+      "Acoustic screens"
+    ],
+    "image": "32.webp",
+    "gallery": [
+      "32.webp",
+      "33.webp",
+      "31.webp"
+    ],
+    "featured": false
+  },
+  {
+    "id": "SI060",
+    "name": "Cedar Studio",
+    "category": "Office Interiors",
+    "style": "Scandinavian",
+    "location": "Aundh",
+    "area": 752,
+    "budget": 1090000,
+    "weeks": 9,
+    "description": "Light oak tones set the scene for switching between solo work and team reviews.",
+    "details": "This 752 sq ft scandinavian brief in Aundh pairs a acoustic screens with layered light. Concealed wiring keeps the longest sightline clear.",
+    "concept": "Place shared desks near daylight and move calls to the perimeter.",
+    "palette": [
+      "#cda574",
+      "#fff8ef",
+      "#959677"
+    ],
+    "materials": [
+      "Oak veneer",
+      "Acoustic felt",
+      "Brushed brass"
+    ],
+    "features": [
+      "Acoustic screens",
+      "Focus booths"
+    ],
+    "image": "32.webp",
+    "gallery": [
+      "32.webp",
+      "33.webp",
+      "31.webp"
+    ],
+    "featured": false
+  }
+]
